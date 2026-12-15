@@ -1,0 +1,17 @@
+BALANCED NEURAL NETWORK RESULTS
+========================================
+
+              precision    recall  f1-score   support
+
+      Normal       0.92      0.82      0.87      9024
+  Suspicious       0.06      0.15      0.09       719
+
+    accuracy                           0.77      9743
+   macro avg       0.49      0.48      0.48      9743
+weighted avg       0.86      0.77      0.81      9743
+
+Accuracy: 0.7679
+Precision: 0.0609
+Recall: 0.1488
+F1 Score: 0.0865
+Training Time: 41.52 seconds

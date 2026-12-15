@@ -1,0 +1,17 @@
+LOGISTIC REGRESSION RESULTS
+========================================
+
+              precision    recall  f1-score   support
+
+      Normal       0.93      0.50      0.65      9024
+  Suspicious       0.08      0.51      0.13       719
+
+    accuracy                           0.50      9743
+   macro avg       0.50      0.51      0.39      9743
+weighted avg       0.87      0.50      0.62      9743
+
+Accuracy: 0.5048
+Precision: 0.0760
+Recall: 0.5118
+F1 Score: 0.1324
+Training Time: 0.35 seconds

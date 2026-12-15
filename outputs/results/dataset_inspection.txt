@@ -1,0 +1,65 @@
+AI CYBERSECURITY DATASET INSPECTION
+==================================================
+Total records: 48711
+Total columns: 15
+
+Columns:
+['user_hash', 'system_name', 'login_timestamp', 'is_second_factor', 'is_suspicious', 'actor_email_anonymized', 'event_name', 'event_time_anonymized', 'ip_address_anonymized', 'ip_city_anonymized', 'ip_country_anonymized', 'login_type', 'login_challenge_method', 'login_challenge_status', 'sensitive_action_name']
+
+Data types:
+user_hash                     str
+system_name                   str
+login_timestamp               str
+is_second_factor          float64
+is_suspicious             float64
+actor_email_anonymized        str
+event_name                    str
+event_time_anonymized         str
+ip_address_anonymized         str
+ip_city_anonymized            str
+ip_country_anonymized         str
+login_type                    str
+login_challenge_method        str
+login_challenge_status        str
+sensitive_action_name         str
+dtype: object
+
+Missing values:
+user_hash                 0
+system_name               0
+login_timestamp           0
+is_second_factor          0
+is_suspicious             0
+actor_email_anonymized    0
+event_name                0
+event_time_anonymized     0
+ip_address_anonymized     0
+ip_city_anonymized        0
+ip_country_anonymized     0
+login_type                0
+login_challenge_method    0
+login_challenge_status    0
+sensitive_action_name     0
+dtype: int64
+
+Duplicate records: 0
+
+Statistical summary:
+                          count unique                                    top  ...  50%  75%  max
+user_hash                 48711  48711                       4e68080fa36fa9ee  ...  NaN  NaN  NaN
+system_name               48711      5                               system_0  ...  NaN  NaN  NaN
+login_timestamp           48711  48711                    2025-01-01 00:00:00  ...  NaN  NaN  NaN
+is_second_factor        48711.0    NaN                                    NaN  ...  1.0  1.0  1.0
+is_suspicious           48711.0    NaN                                    NaN  ...  0.0  0.0  1.0
+actor_email_anonymized    48711    602                        actor_email_261  ...  NaN  NaN  NaN
+event_name                48711     12                          login_success  ...  NaN  NaN  NaN
+event_time_anonymized     48711    177                             2025-03-11  ...  NaN  NaN  NaN
+ip_address_anonymized     48711   3548                        ip_address_1328  ...  NaN  NaN  NaN
+ip_city_anonymized        48711    309                            ip_city_105  ...  NaN  NaN  NaN
+ip_country_anonymized     48711     37                          ip_country_14  ...  NaN  NaN  NaN
+login_type                48711      3                                 reauth  ...  NaN  NaN  NaN
+login_challenge_method    48711     70                               ['none']  ...  NaN  NaN  NaN
+login_challenge_status    48711      5                                 passed  ...  NaN  NaN  NaN
+sensitive_action_name     48711      5  Allowing an app access to Google data  ...  NaN  NaN  NaN
+
+[15 rows x 11 columns]

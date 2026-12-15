@@ -1,0 +1,87 @@
+CYBERSECURITY EDA SUMMARY
+==================================================
+
+Total Records: 48711
+Total Columns: 16
+
+Activity Distribution:
+is_suspicious
+0.0    45116
+1.0     3595
+
+Activity Percentages:
+is_suspicious
+0.0    92.62
+1.0     7.38
+
+Event Type Distribution:
+event_name
+login_success                     31434
+login_failure                      7806
+login_verification                 6407
+logout                             1007
+login_challenge                     561
+password_edit                       553
+risky_sensitive_action_allowed      428
+risky_sensitive_action_blocked      163
+2sv_enroll                          156
+recovery_email_edit                  83
+recovery_phone_edit                  74
+passkey_enrolled                     39
+
+Login Challenge Status:
+login_challenge_status
+passed                      47000
+incorrect_answer_entered     1509
+error                          99
+denied_by_user                 85
+quota_exhausted                18
+
+Login Type Distribution:
+login_type
+reauth             42584
+google_password     6073
+exchange              54
+
+Suspicious Activity by Login Type:
+is_suspicious      0.0   1.0
+login_type                  
+exchange            51     3
+google_password   5630   443
+reauth           39435  3149
+
+Suspicious Activity by Challenge Status:
+is_suspicious               0.0   1.0
+login_challenge_status               
+denied_by_user               78     7
+error                        95     4
+incorrect_answer_entered   1400   109
+passed                    43527  3473
+quota_exhausted              16     2
+
+Login Activity by Hour:
+login_hour
+0     2030
+1     2030
+2     2030
+3     2030
+4     2030
+5     2030
+6     2030
+7     2030
+8     2030
+9     2030
+10    2030
+11    2030
+12    2030
+13    2030
+14    2030
+15    2029
+16    2029
+17    2029
+18    2029
+19    2029
+20    2029
+21    2029
+22    2029
+23    2029
